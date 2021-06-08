@@ -14,7 +14,7 @@ The current version requires **1.17**
 4. While standing on the block click the button. You should be taken to the first block.
 
 # Previous versions
-
+[1.16.5](https://github.com/AelveMC/ColorWarpGates/releases/tag/v2.0)
 
 ## Installation
 No need to unzip.
