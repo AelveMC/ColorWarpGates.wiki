@@ -18,8 +18,11 @@ The current version requires **1.17**
 
 ## Installation
 No need to unzip.
-Just either place the file in your world's data pack folder, or drag it in to the Data Packs option on world creation.
+Place the file in your world's data pack folder, or drag it in to the Data Packs option on world creation.
 
 ## Uninstallation
 1. Run function warp:uninstall
 2. Delete pack from datapacks folder.
+
+## Known Issues
+The pack uses "forceloading" chunks to function. These chunks never unload and excessive amounts of them or having lag machines nearby can be problematic.
