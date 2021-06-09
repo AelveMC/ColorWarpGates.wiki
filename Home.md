@@ -3,15 +3,15 @@ Color-Coded Warps allows you to set independent teleport points for convenient t
 The current version requires **1.17**
 
 ## Notable features:
-- Up to 16 completely independent pairs corresponding to the 16 types of concrete.
+- Up to 16 completely independent pairs corresponding to the 16 colors of shulker boxes.
 - Works in (but not between) all dimensions - including custom ones.
 - Use multiple of the same block. You will be teleported to the nearest matching color.
 
 ## Setup
-1. Place down a concrete block with a button on the top face.
-2. Stand on the block. You should see some particles.
-3. Go somewhere else and do the above again.
-4. While standing on the block click the button. You should be taken to the first block.
+1. Place down a colored shulker box with a button on the top face.
+2. Stand on the box. You should see some particles.
+3. Go somewhere else and do the above steps again using the same color.
+4. While standing on the box click the button. You should be taken to the first box.
 
 # Previous versions
 [1.16.5](https://github.com/AelveMC/ColorWarpGates/releases/tag/v2.0)
